@@ -59,24 +59,24 @@ However, if you're used to working with physical properties, it can be a bit con
 |------------------|-------------------|
 | `border-inline-start` | `border-left` |
 | `border-inline-start-color` | `border-left-color` |
-| `border-inline-start-style` | `border-left-color` |
-| `border-inline-start-width` | `border-left-color` |
+| `border-inline-start-style` | `border-left-style` |
+| `border-inline-start-width` | `border-left-width` |
 | `border-inline-end` | `border-right` |
 | `border-inline-end-color` | `border-right-color` |
-| `border-inline-end-style` | `border-right-color` |
-| `border-inline-end-width` | `border-right-color` |
+| `border-inline-end-style` | `border-right-style` |
+| `border-inline-end-width` | `border-right-width` |
 | `border-inline` | `border-left` & `border-right` |
 | `border-inline-color` | `border-left-color` & `border-right-color` |
 | `border-inline-style` | `border-left-style` & `border-right-style` |
 | `border-inline-width` | `border-left-width` & `border-right-width` |
 | `border-block-start` | `border-top` |
 | `border-block-start-color` | `border-top-color` |
-| `border-block-start-style` | `border-top-color` |
-| `border-block-start-width` | `border-top-color` |
+| `border-block-start-style` | `border-top-style` |
+| `border-block-start-width` | `border-top-width` |
 | `border-block-end` | `border-bottom` |
 | `border-block-end-color` | `border-bottom-color` |
-| `border-block-end-style` | `border-bottom-color` |
-| `border-block-end-width` | `border-bottom-color` |
+| `border-block-end-style` | `border-bottom-style` |
+| `border-block-end-width` | `border-bottom-width` |
 | `border-block` | `border-top` & `border-bottom` |
 | `border-block-color` | `border-top-color` & `border-bottom-color` |
 | `border-block-style` | `border-top-style` & `border-bottom-style` |
