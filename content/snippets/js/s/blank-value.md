@@ -28,7 +28,11 @@ Secondly, empty arrays and objects should also be considered blank. This can be 
 
 ```js
 const isEmptyCollection = value =>
-  (Array.isArray(value) || value === Object(value)) &&
+  (Array.isArray(value) ||
+    (value === Object(value) &&
+      !(value instanceof Date) &&
+      !(value instanceof Set) &&
+      !(value instanceof Map))) &&
   !Object.keys(value).length;
 
 isEmptyCollection([]); // true
@@ -65,7 +69,11 @@ const isFalsy = value => !value;
 const isWhitespaceString = value =>
   typeof value === 'string' && /^\s*$/.test(value);
 const isEmptyCollection = value =>
-  (Array.isArray(value) || value === Object(value)) &&
+  (Array.isArray(value) ||
+    (value === Object(value) &&
+      !(value instanceof Date) &&
+      !(value instanceof Set) &&
+      !(value instanceof Map))) &&
   !Object.keys(value).length;
 const isInvalidDate = value =>
   value instanceof Date && Number.isNaN(value.getTime());
